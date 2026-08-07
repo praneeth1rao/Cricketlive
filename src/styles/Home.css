@@ -1,0 +1,127 @@
+.page {
+  background: #eef2f7;
+  min-height: 100vh;
+  padding: 30px 0;
+}
+
+.match-container {
+  width: 95%;
+  margin: auto;
+}
+
+.match-title {
+  text-align: center;
+  font-size: 35px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.match-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 25px;
+}
+
+.match-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.match-card:hover {
+  transform: translateY(-6px);
+}
+
+.status {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 30px;
+  background: #16a34a;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.teams {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.team {
+  width: 40%;
+  text-align: center;
+}
+
+.team img {
+  width: 70px;
+  height: 70px;
+}
+
+.team h3 {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.team p {
+  margin-top: 8px;
+  font-weight: bold;
+  color: #0a7d28;
+}
+
+.vs {
+  font-size: 26px;
+  font-weight: bold;
+  color: #555;
+}
+
+.info {
+  margin: 8px 0;
+  color: #444;
+}
+
+.venue {
+  margin-top: 10px;
+  color: #666;
+}
+
+.score-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.score-btn:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 768px) {
+  .match-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .teams {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .team {
+    width: 100%;
+  }
+
+  .vs {
+    margin: 10px 0;
+  }
+}
